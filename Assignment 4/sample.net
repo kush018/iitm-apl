@@ -1,0 +1,14 @@
+INPUTS: a b
+OUTPUTS: c # exception
+GATES:
+t1 = AND(t2, a)
+t2 = OR(a, b)
+c = XOR(t1, t2)
+STIMULUS:
+0  0 0  
+1  1 1  
+2  1 0  
+3  0 1  
+
+
+
